@@ -1,0 +1,2 @@
+https://developers.facebook.com/docs/messenger-platform/policy/policy-overview#standard_messaging
+Facebook has a 24h window for businesses to respond. We could help them ensure no message goes unanswered
