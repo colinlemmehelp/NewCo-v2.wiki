@@ -16,6 +16,10 @@ Bigquery stuff
 
 
 
+How to set up JSON schema for BigQuery
+- https://github.com/firebase/extensions/blob/master/firestore-bigquery-export/guides/GENERATE_SCHEMA_VIEWS.md
+
+
 Setting up API better
 -https://medium.com/better-programming/how-to-design-a-restful-api-with-node-js-and-express-in-5-minutes-f0346b1a319d
 - https://hackernoon.com/restful-api-design-with-node-js-26ccf66eab09
