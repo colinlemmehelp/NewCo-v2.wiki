@@ -38,16 +38,10 @@
 - AutoML
 
 #### Website & Analytics
-- BigQuery
+- [BigQuery](https://github.com/colinlemmehelp/NewCo-v2/wiki/BigQuery-and-DataStudio)
 - DataStudio
 - Auth/Dashboards
 
-[Analyics](https://github.com/colinlemmehelp/NewCo-v2/wiki/BigQuery-and-DataStudio)
-
-Welcome to the NewCo-v2 wiki!
-
-OBO - on behalf of
-marinelayer@obo.com
 
 
 For swiftui when detail view is automatically dismissed on update to master view:
