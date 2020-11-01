@@ -37,7 +37,7 @@
 
 #### [Service](https://github.com/colinlemmehelp/NewCo-v2/wiki/Service)
 - Twilio
-- Sendgrid
+- [Sendgrid](https://github.com/colinlemmehelp/NewCo-v2/wiki/Sendgrid)
 - Shopify
 - Stripe
 - Firebase
