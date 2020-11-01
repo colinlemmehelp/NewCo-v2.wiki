@@ -39,7 +39,7 @@
 - Twilio
 - [Sendgrid](https://github.com/colinlemmehelp/NewCo-v2/wiki/Sendgrid)
 - Shopify
-- Stripe
+- [Stripe](https://github.com/colinlemmehelp/NewCo-v2/wiki/Stripe)
 - Firebase
 - AutoML
 
