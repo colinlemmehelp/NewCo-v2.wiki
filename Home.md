@@ -21,7 +21,7 @@
 ## Divisions
 #### iOS Client
 - Figma
-- UI
+- [UI](https://github.com/colinlemmehelp/NewCo-v2/wiki/iOS-UI)
 
 #### iOS Framework
 - Auth
@@ -29,7 +29,7 @@
 - Firebase
 - MVVM
 
-#### Service
+#### [Service](https://github.com/colinlemmehelp/NewCo-v2/wiki/Service)
 - Twilio
 - Sendgrid
 - Shopify
@@ -42,19 +42,5 @@
 - DataStudio
 - Auth/Dashboards
 
-
-
-For swiftui when detail view is automatically dismissed on update to master view:
-- either detatch listeners onDisappear() https://stackoverflow.com/questions/63088521/firebase-and-swiftui-listening-for-real-time-update-strange-behave-weird
-- OR do this? https://stackoverflow.com/questions/63917988/how-to-update-data-in-cloud-firestore-in-different-views-for-swiftui
-- another example of subscribe / unsubscribe https://peterfriese.dev/swiftui-firebase-update-data/
-
-
-Setting up API better
--https://medium.com/better-programming/how-to-design-a-restful-api-with-node-js-and-express-in-5-minutes-f0346b1a319d
-- https://hackernoon.com/restful-api-design-with-node-js-26ccf66eab09
-
-
-- (API with auth) https://www.google.com/search?q=how+to+design+sessions+with+express&oq=how+to+design+sessions+with+express&aqs=chrome..69i57.3787j0j1&sourceid=chrome&ie=UTF-8
-- same^ https://radiostud.io/simple-express-application-session-handling/
-- same^ https://www.geeksforgeeks.org/session-management-using-express-session-module-in-node-js/
+## Misc
+- [Ideas](https://github.com/colinlemmehelp/NewCo-v2/wiki/Ideas)
