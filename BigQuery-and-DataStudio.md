@@ -1,7 +1,9 @@
-BigQuery: https://console.cloud.google.com/bigquery?project=lemmehelpv2-firebase&j=bq:US:bquxjob_5f4f7fc2_1757e4dc447&page=queryresults
+## How to test current queries and dashboard
+- [BigQuery](https://console.cloud.google.com/bigquery?project=lemmehelpv2-firebase&j=bq:US:bquxjob_5f4f7fc2_1757e4dc447&page=queryresults)
+- [Dashboard](https://datastudio.google.com/reporting/430be72e-c67a-40ee-be4f-98fa85039119)
 
-Dashboard: https://datastudio.google.com/reporting/430be72e-c67a-40ee-be4f-98fa85039119
-
+## How to set up scheduled queries
+- https://cloud.google.com/bigquery/docs/scheduling-queries?hl=en_US
 
 Bigquery stuff
 - https://github.com/firebase/extensions/blob/master/firestore-bigquery-export/guides/IMPORT_EXISTING_DOCUMENTS.md
