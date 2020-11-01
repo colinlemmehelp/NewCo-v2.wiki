@@ -1,3 +1,6 @@
+https://dashboard.stripe.com/test/connect/accounts/overview
+
+
 
 Part 1: signing up
 The user clicks a button that says “Create stripe account”
