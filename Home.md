@@ -13,10 +13,16 @@
 - Automations are hard to train and maintain
 - Millions of e-retail companies are on standard backends via Shopify, Magento, BigCommerce
 
-#### Goals
+#### How are we better?
 - Companies should find customer service costs less, is higher quality, and is a breeze to manage
 - Smart college students (our agents) should be able to make $20/h from their beds, instead of $8/h in a coffee shop
-- We should be able to fully automate the bulk of a company's tickets over time
+- We should be able to fully automate the bulk of a company's tickets over time, further reducing costs
+
+#### Endgame
+- Mobile + Web apps
+- Competitive feature set to Gorgias
+- Integrated with all major e-commerce sites (Shopify, Magento, BigCommerce, Wix Commerce)
+- Playbook: onboard companies and fully outsource for a time, then transition company to SAAS / in-house support when AI models are trained
 
 ## Divisions
 #### iOS Client
