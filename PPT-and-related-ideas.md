@@ -1,3 +1,5 @@
+See this google doc: https://docs.google.com/document/d/1jfFSFpg4Hv5WQPYMKCu3H9DpXSN-KRwHAiRLIyezu1c/edit?usp=sharing
+
 Who would buy the business?
 May be attractive to other part-time employers like uber, as a way to add college students into the ecosystem and upsell them into working for uber, postmates, etc
 
